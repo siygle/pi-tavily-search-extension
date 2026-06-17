@@ -1,0 +1,25 @@
+{
+  "name": "pi-tavily-search-extension",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Tavily web search extension for pi coding agent with quota-conscious defaults.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi",
+    "pi-extension",
+    "tavily",
+    "search"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.41"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}
